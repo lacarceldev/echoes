@@ -5,7 +5,7 @@
 ---
 
 [![Steam Wishlist](https://img.shields.io/badge/Steam-Wishlist%20Now-black?logo=steam&logoColor=white)](https://store.steampowered.com/app/4536740/Echoes/)
-[![Play Complete Game](https://img.shields.io/badge/Demo-Play%20Now-red?logo=itchdotio&logoColor=white)](https://store.steampowered.com/app/4788060/Echoes_Demo/) (https://store.steampowered.com/app/4536740/Echoes/)
+[![Play Complete Game](https://img.shields.io/badge/Demo-Play%20Now-red?logo=itchdotio&logoColor=white)](https://store.steampowered.com/app/4788060/Echoes_Demo/)
 [![Play Demo](https://img.shields.io/badge/Demo-Play%20Now-red?logo=itchdotio&logoColor=white)](https://store.steampowered.com/app/4788060/Echoes_Demo/)
 
 * **Genre:** Psychological Horror / Narrative Driven
