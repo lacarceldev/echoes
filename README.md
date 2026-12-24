@@ -15,6 +15,8 @@
 
 📄 **[Complete VS GDD (PDF)](./docs/GDD_VS_Echoes.pdf)**
 📄 **[Official Press Kit (PDF)](./docs/PressKit.pdf)**
+📄 **[Official DeVlogs](https://drive.google.com/drive/folders/1gO4DIWatFW66gVdf685RAmZ3jZNz_Gnc?usp=sharing)**
+
 
 ## 📂 Repository Structure
 
