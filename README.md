@@ -13,6 +13,9 @@
 * **Platform:** PC (Steam, Epic Games)
 * **Core Mechanics:** Environment & Narrative Puzzles, decision-making, affinity system, multiple endings, and real-time environment shifts.
 
+### Project Documentation & Media
+Below you can find the official documentation, press kit, and development logs attached for reference:
+
 📘 **[Complete VS GDD (PDF)](./docs/GDD_VS_Echoes.pdf)**
 📰 **[Official Press Kit (PDF)](./docs/PressKit.pdf)**
 🎬 **[Official DeVlogs](https://drive.google.com/drive/folders/1gO4DIWatFW66gVdf685RAmZ3jZNz_Gnc?usp=sharing)**
