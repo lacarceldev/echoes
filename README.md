@@ -10,7 +10,7 @@
 * **Genre:** Psychological Horror / Narrative Driven
 * **Engine:** Unreal Engine 5
 * **Platform:** PC (Steam, Epic Games)
-* **Core Mechanics:** Environment & Narrative Puzzles, Diegetic UI (in-game smartphone), non-combat evasion, spatial audio mechanics, and real-time environment shifts.
+* **Core Mechanics:** Environment & Narrative Puzzles, decision-making, affinity system, multiple endings, and real-time environment shifts.
 
 📄 **[Complete VS GDD (PDF)](./docs/GDD_VS_Echoes.pdf)**
 📄 **[Official Press Kit (PDF)](./docs/PressKit.pdf)**
