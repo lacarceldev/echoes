@@ -4,9 +4,9 @@
 
 ---
 
-[![Steam Wishlist](https://img.shields.io/badge/Steam-Wishlist%20Now-black?logo=steam&logoColor=white)](https://store.steampowered.com/app/4536740/Echoes/)
-[![Play Complete Game on Steam](https://img.shields.io/badge/Steam-Play%20Complete%20Game-red?logo=steam&logoColor=white)](https://store.steampowered.com/app/4536740/Echoes/)
-[![Play Demo on Steam](https://img.shields.io/badge/Steam-Play%20Demo-black?logo=steam&logoColor=white)](https://store.steampowered.com/app/4788060/Echoes_Demo/)
+[![Steam Wishlist](https://img.shields.io/badge/Steam-Wishlist%20Now-blue?logo=steam&logoColor=white)](https://store.steampowered.com/app/4536740/Echoes/)
+[![Play Complete Game on Steam](https://img.shields.io/badge/Steam-Play%20Complete%20Game-blue?logo=steam&logoColor=white)](https://store.steampowered.com/app/4536740/Echoes/)
+[![Play Demo on Steam](https://img.shields.io/badge/Steam-Play%20Demo-blue?logo=steam&logoColor=white)](https://store.steampowered.com/app/4788060/Echoes_Demo/)
 
 * **Genre:** Psychological Horror / Narrative Driven
 * **Engine:** Unreal Engine 5
